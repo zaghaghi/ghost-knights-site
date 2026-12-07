@@ -1,0 +1,23 @@
+name: Something doesn't work
+description: A bug, a crash, or something that looks wrong
+labels: [bug]
+body:
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where do you play?
+      options: [iPhone, iPad, Mac]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Device and system version
+      placeholder: e.g. iPhone 17, iOS 26.1
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did just before, what you expected, and what happened instead. A screenshot helps.
+    validations:
+      required: true
